@@ -1,6 +1,8 @@
  # Credit Card Default Risk Analysis
 ### An End-to-End Data Analytics & Machine Learning Project
-An individual academic project integrating Data Analytics, Machine Learning, and Business Intelligence to analyze credit card default risk and identify patterns associated with customer repayment behavior.
+Individual Academic Project | University of Jeddah
+
+Academic Courses: Data Analysis & Visualization (CCAI-612) and Applied Machine Learning (CCAI-610)
 
 ---
 
